@@ -22,7 +22,7 @@ b,strong{font-weight:800}small{font-size:12.5px}i,em{font-style:normal}u{text-de
 .pc .city{position:absolute;bottom:290px;background:#5a4c8f;opacity:.55}
 .pc .road{position:absolute;left:0;right:0;bottom:0;height:300px;background:#4d4175;border-top:10px solid #6a5b9c}.pc .road::after{content:'';position:absolute;left:0;right:0;top:20px;height:4px;background:repeating-linear-gradient(90deg,#cfc4ef 0 34px,transparent 34px 68px);opacity:.75}.pc .road::before{content:'';position:absolute;left:0;right:0;top:44px;bottom:0;background:linear-gradient(180deg,#5f8f78,#4c7a68);border-top:8px solid #8d7fc0}
 #tb{display:flex;gap:12px}.pc #tb{position:absolute;left:16px;right:16px;top:14px;height:98px}
-#tb .p{padding:10px 20px;display:flex;flex-direction:column;justify-content:center;min-width:0}#tb small{color:var(--lbl);font-weight:700;font-size:13.5px}#tb .p>b{font-size:23px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#tb .tr{display:flex;gap:18px;font-size:18px;font-weight:800;white-space:nowrap;overflow:hidden}#tb .turn{width:190px;display:flex;flex-direction:column;gap:9px;flex:none}#tb .go{height:54px}#tb .mo{height:35px;font-size:14px}
+#tb .p{padding:10px 20px;display:flex;flex-direction:column;justify-content:center;min-width:0}#tb small{color:var(--lbl);font-weight:700;font-size:13.5px}#tb .p>b{font-size:23px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#tb .tr{display:flex;gap:18px;font-size:18px;font-weight:800;white-space:nowrap;overflow:hidden}#tb .turn{width:190px;display:flex;flex-direction:column;gap:9px;flex:none}#tb .go{flex:1}
 #tb .goal{flex:1;display:flex;flex-direction:column;justify-content:center;padding:10px 20px;min-width:0}
 /* 건물 */
 .bld{background:#4b4070;border-radius:16px 16px 6px 6px;padding:0 10px 10px;box-shadow:0 20px 40px rgba(20,10,50,.45);display:flex;flex-direction:column;gap:8px}.pc .bld{position:absolute;left:290px;top:128px;width:916px}
@@ -37,7 +37,7 @@ b,strong{font-weight:800}small{font-size:12.5px}i,em{font-style:normal}u{text-de
 .pop{position:absolute;z-index:6;border-radius:99px;font-weight:900;font-size:14px;padding:2px 11px;opacity:0;animation:pop 1.9s cubic-bezier(.2,.9,.3,1.2) forwards;pointer-events:none;white-space:nowrap}@keyframes pop{0%{opacity:0;transform:translateY(26px) scale(.4)}18%{opacity:1;transform:translateY(0) scale(1.18)}30%{transform:scale(1)}75%{opacity:1}100%{opacity:0;transform:translateY(-22px)}}
 .ex{border-radius:9px;background:rgba(255,255,255,.05);border:2px dashed #8b7cc4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#e6dfff;font-weight:800}.ex:hover{border-color:var(--gold);background:rgba(255,255,255,.1)}.pl{width:36px;height:36px;border-radius:50%;background:var(--vi);display:grid;place-items:center;font-size:23px;font-weight:900;color:#fff;box-shadow:0 0 0 4px rgba(123,92,255,.3);line-height:1}
 /* 만드는 책 */
-#lc{padding:11px 11px 9px}.pc #lc{position:absolute;left:16px;top:128px;width:262px;max-height:502px;overflow-y:auto;scrollbar-width:thin}#lc .ct{margin:11px 3px 6px}#lc .ct i{font-size:12.5px}#lc small.no{display:block;color:var(--dim);padding:0 3px 4px}
+#lc{padding:11px 11px 9px}.pc #lw{position:absolute;left:16px;top:128px;bottom:14px;width:262px;display:flex;flex-direction:column;gap:11px}.pc #lc{flex:0 1 auto;min-height:0;overflow-y:auto;scrollbar-width:thin}#lc .ct{margin:11px 3px 6px}#lc .ct i{font-size:12.5px}#lc small.no{display:block;color:var(--dim);padding:0 3px 4px}
 .mk1{display:flex;align-items:center;gap:10px;width:100%;padding:7px 9px;border-radius:12px;background:var(--chip);border:1px solid var(--chipb);margin-bottom:6px;min-width:0;position:relative}.mk1:hover{border-color:#b9a1ff}.mk1 .tx{flex:1;min-width:0}.mk1 .tx b{display:block;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mk1 small{display:block;color:var(--dim)}.mk1 small.hot{color:var(--gold);font-weight:800}.mk1 .bar{height:5px;margin-top:3px}.pc .mk1{padding:4px 8px;margin-bottom:5px;line-height:1.25}.pc .mk1 .cv.sm{width:28px;height:38px;font-size:15px}.pc .mk1 .tx b{font-size:14px}.pc .mk1 small{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mk1 .bang,.ct .bang{position:static;flex:none;width:22px;height:22px;font-size:13px;border-width:2px}.ct .bang{display:inline-flex;vertical-align:-4px;margin-left:5px}.cv.no{background:none!important;border:2px dashed #8b7cc4;box-shadow:none;color:#cfc4ef;font-size:15px}
 .lnb{background:var(--gold);color:#4a3300!important;font-weight:800;font-size:13.5px;border-radius:99px;padding:4px 13px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3)}.lnb.neg{background:#ff4d6d;color:#fff!important}.lnb:hover{filter:brightness(1.08)}
@@ -57,7 +57,7 @@ b,strong{font-weight:800}small{font-size:12.5px}i,em{font-style:normal}u{text-de
 #rc .card{padding:13px 17px;display:block;width:100%}.ct{display:flex;justify-content:space-between;gap:8px;font-size:14px;font-weight:800;color:var(--lbl);margin-bottom:5px}.ct i{color:var(--gold)}.big{display:block;font-size:25px;font-weight:800;margin-bottom:5px}
 .rk,.wr{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;padding:6px 0;font-size:14.5px;border-top:1px solid var(--line)}.rk span{color:var(--sub)}.rk b{white-space:nowrap}.wr span{min-width:0;flex:1}.wr small{display:block;color:var(--dim)}.wr>b{color:var(--gold);white-space:nowrap}.wr .t1{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}button.wr:hover .t1{text-decoration:underline}.wr.me,.wr.me span,.wr.me b{color:var(--gold);font-weight:800}.wr i.no{display:inline-block;width:20px;font-weight:700}
 .wr.h1>span .t1::before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff4d6d;margin-right:7px;vertical-align:2px}
-#rc .todo{flex:0 1 auto;min-height:92px;overflow-y:auto;scrollbar-width:thin}#rc .rank{flex:none}.hbn{display:flex;flex-direction:column;justify-content:center;gap:9px;text-align:left}.pc .hbn{position:absolute;left:16px;top:682px;width:262px;height:146px;padding:12px 18px}.hbn:hover{border-color:var(--gold)}.hh{display:flex;justify-content:space-between;align-items:center;font-size:19px}.hbn small{color:var(--sub);font-size:13.5px}.hbn .fs{display:flex}.hbn .face{width:42px;height:42px}.hbn .face+.face{margin-left:-8px}.hbn .bang,.hbs .bang{position:static;flex:none;width:24px;height:24px;font-size:14px}.hbs .bang{width:20px;height:20px;font-size:12px;border-width:2px;box-shadow:none}
+#rc .todo{flex:0 1 auto;min-height:92px;overflow-y:auto;scrollbar-width:thin}#rc .rank{flex:none}.hbn{display:flex;flex-direction:column;justify-content:center;gap:9px;text-align:left}.pc .hbn{flex:none;width:100%;padding:11px 14px 12px;gap:5px}.hbn:hover{border-color:var(--gold)}.hh{display:flex;align-items:center;gap:8px;font-size:19px;min-height:34px}.hh>b:first-child{flex:1}.hbn small{color:var(--sub);font-size:13.5px}.hbn .fs{display:flex}.hbn .face{width:34px;height:34px}.hbn .face+.face{margin-left:-10px}.hbn .bang,.hbs .bang{position:static;flex:none;width:24px;height:24px;font-size:14px}.hbs .bang{width:20px;height:20px;font-size:12px;border-width:2px;box-shadow:none}
 .trl{display:flex;gap:8px;align-items:center;margin:0 0 10px;position:relative}.hbs{flex:none;display:flex;align-items:center;gap:6px;background:var(--vi);border:1px solid #a894ff;border-radius:99px;padding:5px 12px;font-size:13.5px;font-weight:800;white-space:nowrap}
 /* 폰 */
 .ph{background:#3f6657}.ph #st{position:relative;padding:62px 10px 0;overflow-x:clip}.ph .sky{height:640px;bottom:auto;background:linear-gradient(180deg,#6f86d6 0,#b7a6f0 260px,#ffc7dc 420px,#ffd9b8 520px)}
@@ -69,7 +69,7 @@ b,strong{font-weight:800}small{font-size:12.5px}i,em{font-style:normal}u{text-de
 .ph .yard{margin:0 -10px;background:linear-gradient(180deg,#5f8f78,#4c7a68);padding:16px 16px 14px;gap:18px;position:relative}.ph .hs{width:158px}.ph .rf{height:30px;margin:0 -6px}.ph .hs .in{height:112px;margin:0;border-width:4px}.ph .hs .ppl .ch{height:90px}.ph .hs.nw .in{margin:30px -6px 0;border-width:2px;border-top:2px dashed #cfc4ef}.ph .nm b{font-size:13px;padding:2px 4px 2px 11px}.ph .nm b i{font-size:11.5px;padding:1px 8px}.ph .nm small{font-size:12px}
 .ph #lc{margin:10px 0;position:relative}.ph .mk1 .tx b{font-size:15px}
 .ph #rc{display:flex;flex-direction:column;gap:10px;margin:0 -10px;padding:12px 10px 104px;background:#3f6657;position:relative}
-.ph .bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#1b1430;padding:11px 12px max(15px,env(safe-area-inset-bottom));display:grid;grid-template-columns:1.2fr 1fr;gap:10px}.ph .bot .go{height:50px;font-size:17px;border-radius:14px}.ph .bot .mo{height:50px;font-size:15px;border-radius:14px;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
+.ph .bot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#1b1430;padding:11px 12px max(15px,env(safe-area-inset-bottom));display:grid;gap:10px}.ph .bot .go{height:50px;font-size:17px;border-radius:14px}.ph .bot .mo{height:50px;font-size:15px;border-radius:14px;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)}
 /* 창 */
 #ov{position:fixed;inset:0;z-index:50;background:rgba(14,9,30,.66);display:flex;justify-content:center;align-items:flex-start;padding:5vh 16px;overflow-y:auto;scrollbar-width:thin}
 .win{width:min(var(--ww,1080px),100%);background:rgba(27,20,50,.985);border:1px solid var(--pbd);border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.5);overflow:clip;position:relative;margin:auto 0;animation:wn .18s ease-out}@keyframes wn{from{transform:translateY(12px);opacity:.3}}.win.still{animation:none}
@@ -663,24 +663,25 @@ const todoKey = t => `${t.k}${t.id}/${t.n || 0}`;
 // 아까(h0)는 없던 느낌표. 사라진 일은 h0에서 지워서, 다시 생기면 또 알린다
 const wake = (S, h0) => { const L = todos(S), now = new Set(L.map(todoKey)); for (const k of h0) if (!now.has(k)) h0.delete(k); return L.find(t => t.at && !h0.has(todoKey(t))); };
 function todos(S) {
-  const L = [];
+  const L = [], mon = Math.floor(S.w / 4);
   for (const b of S.books) { if (b.gate) L.push({ k: 'gate', id: b.id, at: 'r' + b.rid, hot: 1, t: `《${b.t}》 ${b.gate === 1 ? '원고 손보기' : '제목과 표지 정하기'}`, s: '누구에게 맡길지 골라 주세요' }); if (b.st === 'ready') L.push({ k: 'print', id: b.id, at: 'r' + b.rid, hot: 1, t: `《${b.t}》 몇 부 찍을까요?`, s: '편집이 끝났어요' }); }
-  for (const b of S.books) if (b.st === 'edit' && !b.gate && !canWork(S, room(S, b.rid))) L.push({ k: 'empty', id: b.rid, at: 'r' + b.rid, hot: 1, n: S.w, t: `${roomName(S, room(S, b.rid))} 사람 없음`, s: `《${b.t}》 만들기가 멈췄어요` });
-  // 노는 편집팀: 맡길 원고나 살 수 있는 원고가 있으면 매주 느낌표가 뜬다 (멈춘 책 · 마이너스 통장도 풀릴 때까지 매주)
+  for (const b of S.books) if (b.st === 'edit' && !b.gate && !canWork(S, room(S, b.rid))) L.push({ k: 'empty', id: b.rid, at: 'r' + b.rid, hot: 1, n: mon, t: `${roomName(S, room(S, b.rid))} 사람 없음`, s: `《${b.t}》 만들기가 멈췄어요` });
+  // 노는 편집팀: 놀기 시작할 때, 맡길 원고나 살 수 있는 원고가 생겼을 때, 그대로면 달마다 새 느낌표 (멈춘 책 · 마이너스 통장도 달마다)
   const pl = roomsOf(S, 'plan')[0];
-  for (const r of roomsOf(S, 'edit')) if (!bookIn(S, r.id) && canWork(S, r)) L.push({ k: 'idle', id: r.id, at: S.ms.length ? 'r' + r.id : pl && S.of.some(m => m.p <= S.cash) ? 'r' + pl.id : '', hot: 1, n: S.w, t: S.ms.length ? `${roomName(S, r)}에 원고 맡기기` : '원고 고르기', s: S.ms.length ? `기다리는 원고 ${S.ms.length}편` : `${josa(roomName(S, r), '이')} 비어 있어요` });
+  const ofr = !S.ms.length && pl && S.of.some(m => m.p <= S.cash); // 살 수 있는 원고가 있다
+  for (const r of roomsOf(S, 'edit')) if (!bookIn(S, r.id) && canWork(S, r)) L.push({ k: 'idle', id: r.id, at: S.ms.length ? 'r' + r.id : ofr ? 'r' + pl.id : '', hot: 1, n: (S.ms.length ? 'm' : ofr ? 'o' : 'x') + mon, t: S.ms.length ? `${roomName(S, r)}에 원고 맡기기` : '원고 고르기', s: S.ms.length ? `기다리는 원고 ${S.ms.length}편` : `${josa(roomName(S, r), '이')} 비어 있어요` });
   for (const b of S.books) if (lowStock(S, b)) L.push({ k: 'stock', id: b.id, n: b.stock ? 0 : 1, t: `《${b.t}》 재고 ${b.stock.toLocaleString()}부`, s: b.stock ? '곧 다 팔릴 것 같아요' : '품절이라 주문을 놓치고 있어요' });
   for (const x of S.staff) if (x.worry) L.push({ k: 'worry', id: x.id, t: `${x.name} 직원이 고민 중이에요`, s: '월급을 올려 주면 마음을 돌릴 수 있어요' });
   for (const a of conOf(S)) if (a.con.end - S.w <= 8) L.push({ k: 'renew', id: a.id, at: 'a' + a.id, n: a.con.end - S.w <= 2 ? 1 : 0, t: `${a.name} 작가 재계약`, s: `${a.con.end - S.w}주 뒤 계약이 끝나요` });
   for (const a of conOf(S)) if (!a.con.ed && a.con.nx == null) L.push({ k: 'noed', id: a.id, at: 'a' + a.id, hot: 1, t: `${a.name} 작가 담당 편집자 없음`, s: S.me.duty.edit || S.staff.some(x => room(S, x.room).k === 'edit') ? '누구에게 맡길지 골라 주세요' : '편집팀에 사람이 없어요' });
-  const mon = Math.floor(S.w / 4), mw = 4 - S.w % 4, f = fixed(S).all;
+  const mw = 4 - S.w % 4, f = fixed(S).all;
   if (S.cdn && S.cd.length && S.w % 4 === 0) L.push({ k: 'cand', id: 0, at: 'c', n: mon, t: `새 지원자 ${S.cd.length}명`, s: S.cd.map(x => { const k = topJ(x); return `${JN[k]} ${Math.round(x.sk[k])}`; }).join(' · ') }); // 새로 온 주에 한 번만. 빨간 점은 볼 때까지 남는다
   if (S.cd.length) for (const r of S.rooms) if (capOf(r) && r.k !== 'plan' && !staffIn(S, r.id).length && !(r.k === 'edit' && (canWork(S, r) || bookIn(S, r.id)))) L.push({ k: 'vac', id: r.id, n: mon, t: `${roomName(S, r)} 사람 없음`, s: `지원자 ${S.cd.length}명이 와 있어요` });
   if (S.cash >= 0 && mw <= 2 && S.cash + recvIn(S, mw) < f) L.push({ k: 'short', id: 0, at: 'm', n: mon, t: '월말에 돈이 모자랄 것 같아요', s: `${mw}주 뒤 ${Math.round(f / M).toLocaleString()}만 원이 나가요` });
-  if (S.cash < 0) L.push({ k: 'cash', id: 0, at: 'm', hot: 1, n: S.w, t: '통장이 마이너스예요', s: '월말을 두 번 넘기면 문을 닫아요' });
-  // 문학상: 공고는 생길 때와 마지막 주에, 심사위원 · 수상작은 정할 때까지 매주 멈춘다
+  if (S.cash < 0) L.push({ k: 'cash', id: 0, at: 'm', hot: 1, n: mon, t: '통장이 마이너스예요', s: '월말을 두 번 넘기면 문을 닫아요' });
+  // 문학상: 공고 · 심사위원 · 수상작 모두 생길 때와 마지막 주에 멈춘다
   const z = S.fd && S.fd.pz, ceo = roomsOf(S, 'ceo')[0].id; if (z && z.st === 1) { const lf = PZ.w1 - S.w % 48; L.push({ k: 'pz', id: 1, at: 'r' + ceo, hot: 1, n: lf <= 1 ? 1 : 0, t: `${pzName(S)} 공고`, s: lf <= 1 ? '이번 주까지 내야 해요' : `${lf}주 안에 내야 해요` }); }
-  if (z && z.st > 2) L.push({ k: 'pz', id: z.st, at: 'r' + ceo, hot: 1, n: S.w, t: `${pzName(S)} ${z.st === 3 ? '심사위원 고르기' : '수상작 정하기'}`, s: `${Math.max(1, PZ.w2 - S.w % 48)}주 안에 정해야 해요` });
+  if (z && z.st > 2) L.push({ k: 'pz', id: z.st, at: 'r' + ceo, hot: 1, n: PZ.w2 - S.w % 48 <= 1 ? 1 : 0, t: `${pzName(S)} ${z.st === 3 ? '심사위원 고르기' : '수상작 정하기'}`, s: `${Math.max(1, PZ.w2 - S.w % 48)}주 안에 정해야 해요` });
   return L;
 }
 const roomName = (S, r) => r.nm || roomName0(S, r);
@@ -807,16 +808,16 @@ function houses() {
 }
 function todoL() {
   const L = E.todos(S), A = { gate: 'gate', print: 'print', stock: 'book', worry: 'person', renew: 'author', cash: 'money', short: 'money', empty: 'room', vac: 'hire', idle: 'work', pz: 'fd', noed: 'author', cand: 'cands' };
-  return `<div class="card todo"><span class="ct">이번 주 할 일<i>${L.length ? L.length + '건' : ''}</i></span>${L.length ? L.map(t => `<button class="wr${t.hot ? ' h1' : ''}" data-a="${t.k === 'idle' && !S.ms.length ? 'mss' : A[t.k] + ':' + t.id}"><span><span class="t1">${esc(t.t)}</span><small>${esc(t.s)}</small></span><b>›</b></button>`).join('') : '<div class="wr"><span>급한 일은 없어요<small>‘다음 일까지’를 누르면 빨리 넘어가요</small></span></div>'}</div>`;
+  return `<div class="card todo"><span class="ct">이번 주 할 일<i>${L.length ? L.length + '건' : ''}</i></span>${L.length ? L.map(t => `<button class="wr${t.hot ? ' h1' : ''}" data-a="${t.k === 'idle' && !S.ms.length ? 'mss' : A[t.k] + ':' + t.id}"><span><span class="t1">${esc(t.t)}</span><small>${esc(t.s)}</small></span><b>›</b></button>`).join('') : '<div class="wr"><span>급한 일은 없어요<small>다음 일까지 넘기면 돼요</small></span></div>'}</div>`;
 }
 function ranks() {
   const L = E.rank(S), R = S.rk || {}, top = L.slice(0, 5), my = L.findIndex(x => x.id); if (my > 4) top[4] = L[my];
   return `<button class="card rank" data-a="books"><span class="ct">이번 주 판매 순위<i>우리 책 ›</i></span>${top.map(x => { const i = L.indexOf(x), o = R[x.t], d = o == null ? '<span class="up"> NEW</span>' : o > i ? `<span class="up"> ▲${o - i}</span>` : o < i ? `<span class="dn"> ▼${i - o}</span>` : ''; return `<div class="wr${x.id ? ' me' : ''}"><span class="t1"><i class="no">${i + 1}</i>${esc(x.t)}${x.n ? d : ''}</span><b>${num(x.n)}부</b></div>`; }).join('')}</button>`;
 }
-// 채용 배너. 새 지원자가 오면 볼 때까지 빨간 점 (PC는 작가 자리 왼쪽, 폰은 맨 위 유행 옆에 작게)
+// 채용 배너. 새 지원자가 오면 볼 때까지 빨간 점 (PC · 폰 모두 출판사 이름 바로 아래. 폰은 작게)
 function hireB() {
   const n = S.cd.length, mw = 4 - S.w % 4, bn = AL.c ? '<em class="bang">!</em>' : '';
-  return phone() ? `<button class="hbs" data-a="cands">🙋 채용${n ? ` ${n}명` : ''}${bn}</button>` : `<button class="card hbn" data-a="cands"><span class="hh"><b>🙋 채용</b>${bn || '<b>›</b>'}</span>${n ? `<span class="fs">${S.cd.slice(0, 5).map(face).join('')}</span>` : ''}<small>${n ? `지원자 ${n}명 · ${mw}주 뒤에 바뀌어요` : `${mw}주 뒤에 지원자가 와요`}</small></button>`;
+  return phone() ? `<button class="hbs" data-a="cands">🙋 채용${n ? ` ${n}명` : ''}${bn}</button>` : `<button class="card hbn" data-a="cands"><span class="hh"><b>🙋 채용</b>${n ? `<span class="fs">${S.cd.slice(0, 4).map(face).join('')}</span>` : ''}${bn || '<b>›</b>'}</span><small>${n ? `지원자 ${n}명 · ${mw}주 뒤에 바뀌어요` : `${mw}주 뒤에 지원자가 와요`}</small></button>`;
 }
 function cards() {
   const mw = 4 - S.w % 4, f = E.fixed(S).all, inn = E.recvIn(S, 4);
@@ -825,8 +826,8 @@ function cards() {
 function render() {
   if (!S) return; AL = alerts(); const ph = phone(), [y, m, w] = date(S.w); document.body.className = ph ? 'ph' : 'pc';
   const yl = $('.yard') ? $('.yard').scrollLeft : 0, sy = scrollY, KS = ['#lc', '#rc .todo', '.trr'], ks = KS.map(q => $(q) ? [$(q).scrollTop, $(q).scrollLeft] : [0, 0]), G = E.GEN.filter(g => Math.abs(S.tr[g].v) > .25).sort((a, b) => S.tr[b].v - S.tr[a].v).map(g => `<span class="${S.tr[g].v > 0 ? 'up' : 'dn'}">${E.GN[g]} ${S.tr[g].v > 0 ? '▲' : '▼'}</span>`).join('') || '<span>잠잠해요</span>', goal = E.GOAL[S.goal];
-  const nx = `<button class="go" data-a="next" title="스페이스">다음 주 ▶</button><button class="mo" data-a="skip">다음 일까지 ▶▶</button>`;
-  $('#app').innerHTML = `<div id="st"><div class="sky"></div>${ph ? `<div class="tp"><b>${esc(S.name)}</b><span>${y}년 ${m}월 ${w}주</span><button class="lnb${S.cash < 0 ? ' neg' : ''}" data-a="money">${won(S.cash)} · 대출</button></div><div class="trl"><div class="trr">${G}</div>${hireB()}</div>` : `<i class="city" style="left:1240px;width:100px;height:330px"></i><i class="city" style="left:1350px;width:90px;height:400px"></i><i class="city" style="left:1450px;width:150px;height:290px"></i>`}<div class="road"></div>${ph ? '' : `<div id="tb"><div class="card p" style="width:270px"><small>출판사</small><b>${esc(S.name)}</b></div><div class="card p" style="width:160px"><small>${y}년</small><b>${m}월 ${w}주</b></div><div class="card p" style="width:auto;min-width:250px"><small>지금 유행</small><div class="tr">${G}</div></div><button class="card goal" data-a="goals"><small>다음 목표</small><b style="font-size:18px">${goal ? goal.t : '모두 이뤘어요!'}</b></button><div class="turn">${nx}</div></div>`}${ph ? '' : desk()}${building()}${ph ? desk() + '<div class="road2"></div>' : ''}${ph ? '' : hireB()}${houses()}${cards()}${ph ? `<div class="bot">${nx}</div>` : ''}</div>`;
+  const nx = `<button class="go" data-a="skip" title="스페이스">다음 일까지 ▶▶</button>`;
+  $('#app').innerHTML = `<div id="st"><div class="sky"></div>${ph ? `<div class="tp"><b>${esc(S.name)}</b><span>${y}년 ${m}월 ${w}주</span><button class="lnb${S.cash < 0 ? ' neg' : ''}" data-a="money">${won(S.cash)} · 대출</button></div><div class="trl">${hireB()}<div class="trr">${G}</div></div>` : `<i class="city" style="left:1240px;width:100px;height:330px"></i><i class="city" style="left:1350px;width:90px;height:400px"></i><i class="city" style="left:1450px;width:150px;height:290px"></i>`}<div class="road"></div>${ph ? '' : `<div id="tb"><div class="card p" style="width:262px"><small>출판사</small><b>${esc(S.name)}</b></div><div class="card p" style="width:160px"><small>${y}년</small><b>${m}월 ${w}주</b></div><div class="card p" style="width:auto;min-width:250px"><small>지금 유행</small><div class="tr">${G}</div></div><button class="card goal" data-a="goals"><small>다음 목표</small><b style="font-size:18px">${goal ? goal.t : '모두 이뤘어요!'}</b></button><div class="turn">${nx}</div></div>`}${ph ? desk() : `<div id="lw">${hireB()}${desk()}</div>`}${building()}${ph ? '<div class="road2"></div>' : ''}${houses()}${cards()}${ph ? `<div class="bot">${nx}</div>` : ''}</div>`;
   if (ph) { const st = $('#st'), rd = $('.road'); st.insertBefore(rd, $('.road2')); $('.road2').remove(); }
   if ($('.yard')) $('.yard').scrollLeft = yl; fit(); KS.forEach((q, i) => { if ($(q)) [$(q).scrollTop, $(q).scrollLeft] = ks[i]; }); if (ph) scrollTo(0, sy); pops(); // 보던 자리 그대로
 }
@@ -1055,10 +1056,10 @@ function one() { S.rk = {}; E.rank(S).forEach((x, i) => { S.rk[x.t] = i; }); con
 function sums(A0) {
   const K = [...new Map(A0.filter(x => x.stop || x.keep).map(x => [x.keep ? x.ic : x.t, x])).values()].slice(-4), L = A0.filter(x => !x.stop && !x.keep).slice(-(5 - K.length)).concat(K);
   L.forEach((x, i) => setTimeout(() => toast(`${x.ic} ${esc(x.t)}`), i * 160)); }
-function next() { if (S.over) return pump(); POP = one(); sums(S.sum); save(); render(); setTimeout(pump, S.news.length && POP.length ? 750 : 0); }
+const ASK = new Set(), askK = b => `${b.id}/${b.gate || 'r'}`; // 한 번 물어본 정할 일. 창을 닫고 다시 누르면 미룬 채로 쭉 넘기고, 같은 일로는 다시 막지 않는다 (느낌표는 남아 있다)
 function skip() {
-  if (S.over) return pump(); const g = S.books.find(b => b.gate), r = S.books.find(b => b.st === 'ready'); if (g || r) { toast('먼저 정할 일이 있어요'); return open(g ? 'gate' : 'print', (g || r).id); }
-  // 느낌표가 뜰 때만 멈춘다 (쉬는 편집팀에 맡길 원고가 있거나 통장이 마이너스면 느낌표가 그대로여도 매주 멈춘다). 그동안 나온 소식은 모아서 멈춘 뒤에 보여 준다 (아무 일이 없어도 1년이면 멈춘다)
+  if (S.over) return pump(); const nw = b => !ASK.has(askK(b)), g = S.books.find(b => b.gate && nw(b)), r = S.books.find(b => b.st === 'ready' && nw(b)); if (g || r) { ASK.add(askK(g || r)); toast('먼저 정할 일이 있어요. 한 번 더 누르면 미루고 넘어가요'); return open(g ? 'gate' : 'print', (g || r).id); }
+  // 늘 새 느낌표가 뜰 때까지 쭉 넘긴다. 이미 떠 있는 느낌표로는 멈추지 않는다. 그동안 나온 소식은 모아서 멈춘 뒤에 보여 준다 (아무 일이 없어도 1년이면 멈춘다)
   const h0 = new Set(E.todos(S).map(E.todoKey)), L = []; let i = 0, why; do { POP = one(); L.push(...S.sum); i++; why = E.wake(S, h0); } while (i < 48 && !S.over && !why);
   sums(L.filter(x => x.ic !== '💸' || i < 5)); if (i > 1) toast(`⏩ ${i}주가 지났어요`); save(); render(); setTimeout(pump, S.news.length ? 500 : 0);
 }
@@ -1067,10 +1068,10 @@ const no = r => { if (r) toast('🙅 ' + r); return !r; };
 const upd = () => { save(); render(); still = 1; draw(); };
 const A = {
   // 일의 결과를 보고 닫으면 메인으로 (일을 마치면 어느 창에서 왔든 메인으로 나온다. 대출 · 켜고 끄기 · 고르기는 그 창에 남는다)
-  x: () => top() && top().k === 'news' ? A.news() : close(top() && top().res), none: () => {}, next, skip, title, cont: () => { S = load(); E.tidy(S); render(); pump(); }, make: () => { N = null; maker(); },
+  x: () => top() && top().k === 'news' ? A.news() : close(top() && top().res), none: () => {}, skip, title, cont: () => { ASK.clear(); S = load(); E.tidy(S); render(); pump(); }, make: () => { N = null; maker(); },
   mksx: () => { keepN(); N.sx = N.sx === 'f' ? 'm' : 'f'; maker(); }, mkre: () => { keepN(); N.key = rk(); maker(); }, mkpre: k => { keepN(); N.pre = k; N.sk = PRE[k][1].slice(); maker(); },
   mkst: (i, d) => { keepN(); i = +i; d = +d; const l = TOTAL - N.sk.reduce((a, b) => a + b, 0); if (d > 0 && l < d) return; N.sk[i] = E.cl(N.sk[i] + d, LO, HI); N.pre = ''; maker(); },
-  begin: () => { keepN(); const o = load(); if (o && !o.over && !N.ok) return open('sure', 0, { t: '새로 시작할까요?', s: `하던 게임(${esc(o.name)} ${date(o.w)[0]}년 ${date(o.w)[1]}월)은 지워져요. 되돌릴 수 없어요.`, y: 'begin2', b: '새로 시작' });
+  begin: () => { ASK.clear(); keepN(); const o = load(); if (o && !o.over && !N.ok) return open('sure', 0, { t: '새로 시작할까요?', s: `하던 게임(${esc(o.name)} ${date(o.w)[0]}년 ${date(o.w)[1]}월)은 지워져요. 되돌릴 수 없어요.`, y: 'begin2', b: '새로 시작' });
     const sk = {}; E.JOB.forEach((k, i) => { sk[k] = N.sk[i]; }); S = E.newGame({ seed: Math.floor(Math.random() * 2e9), name: N.name.trim() || '새싹 출판사', me: { name: N.me.trim() || '대표', sx: N.sx, key: N.key }, sk }); save(); scrollTo(0, 0); render(); toast(`🌱 ${esc(S.name)} 문을 열었어요!`, 'gl'); },
   begin2: () => { N.ok = 1; W = []; draw(); A.begin(); },
   room: id => open('room', +id), mss: () => { while (top() && top().k === 'work') W.pop(); open('mss'); },
@@ -1110,8 +1111,8 @@ document.addEventListener('click', e => { const t = e.target.closest('[data-a]')
 document.addEventListener('input', e => { const w = top(); if (e.target.id !== 'pnn' || !w || w.k !== 'print') return; const v = e.target.value.replace(/\D/g, ''); if (v !== e.target.value.replace(/,/g, '')) e.target.value = v; w.n = +v; const t = document.createElement('template'); t.innerHTML = V.print(w).h; for (const q of ['pn1', 'pn2', 'pn3', 'pn4', 'pn5']) $('#' + q).innerHTML = t.content.querySelector('#' + q).innerHTML; $('.pnr').className = t.content.querySelector('.pnr').className; });
 document.addEventListener('focusout', e => { if (e.target.id === 'pnn' && top() && top().n) e.target.value = num(top().n); });
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { if (e.target.id === 'pnn') e.target.blur(); if (e.target.id === 'rnn') A.doren(top().id); } if (e.key === 'Escape' && W.length && top().k !== 'news') A.x();
-  // 스페이스: 다음 주. 소식 창이 떠 있으면 닫고, 다른 창이 열려 있으면 아무것도 안 한다
-  if ((e.key === ' ' || e.code === 'Space') && S && !/INPUT|TEXTAREA/.test(e.target.tagName)) { if (!S.over && (!W.length || top().k === 'news')) { e.preventDefault(); if (document.activeElement) document.activeElement.blur(); if (!e.repeat) { if (W.length) { if (!top().busy) A.news(); } else if ($('#st')) next(); } } } });
+  // 스페이스: 다음 일까지. 소식 창이 떠 있으면 닫고, 다른 창이 열려 있으면 아무것도 안 한다
+  if ((e.key === ' ' || e.code === 'Space') && S && !/INPUT|TEXTAREA/.test(e.target.tagName)) { if (!S.over && (!W.length || top().k === 'news')) { e.preventDefault(); if (document.activeElement) document.activeElement.blur(); if (!e.repeat) { if (W.length) { if (!top().busy) A.news(); } else if ($('#st')) skip(); } } } });
 document.addEventListener('keyup', e => { if (e.key === ' ' && S && (!W.length || top().k === 'news')) e.preventDefault(); });
 let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (S) render(); }, 120); });
 chLoad(title);
