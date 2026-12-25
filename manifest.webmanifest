@@ -1,0 +1,18 @@
+{
+  "id": "/saessak-play/",
+  "name": "새싹 출판사 2",
+  "short_name": "새싹 출판사 2",
+  "description": "작은 출판사를 키우는 경영 게임",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#efcdb4",
+  "theme_color": "#403b3a",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
